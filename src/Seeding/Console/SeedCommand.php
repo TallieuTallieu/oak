@@ -13,6 +13,8 @@ use Oak\Seeding\SeederManager;
 
 /**
  * Manually execute one explicitly selected seeder.
+ *
+ * @deprecated Use dry's revision system (tallieutallieu/dry) instead; oak's Migration and Seeding modules will be removed.
  */
 class SeedCommand extends Command
 {

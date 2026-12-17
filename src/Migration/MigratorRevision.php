@@ -6,6 +6,9 @@ use InvalidArgumentException;
 use Oak\Contracts\Migration\RevisionInterface;
 use RuntimeException;
 
+/**
+ * @deprecated Use dry's revision system (tallieutallieu/dry) instead; oak's Migration and Seeding modules will be removed.
+ */
 class MigratorRevision implements RevisionInterface
 {
     /**

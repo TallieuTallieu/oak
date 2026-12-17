@@ -9,6 +9,8 @@ use Oak\Seeding\Exception\UnknownSeederException;
 
 /**
  * Explicitly registered seeders, resolved only when selected for execution.
+ *
+ * @deprecated Use dry's revision system (tallieutallieu/dry) instead; oak's Migration and Seeding modules will be removed.
  */
 class SeederManager
 {

@@ -9,6 +9,8 @@ use Oak\ServiceProvider;
 
 /**
  * Register the seeder manager and its optional console entry point.
+ *
+ * @deprecated Use dry's revision system (tallieutallieu/dry) instead; oak's Migration and Seeding modules will be removed.
  */
 class SeedingServiceProvider extends ServiceProvider
 {

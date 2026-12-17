@@ -7,6 +7,8 @@ use Oak\Contracts\Migration\RevisionInterface;
 
 /**
  * Execute a named seeder at a chosen point in a migration sequence.
+ *
+ * @deprecated Use dry's revision system (tallieutallieu/dry) instead; oak's Migration and Seeding modules will be removed.
  */
 class SeederRevision implements RevisionInterface
 {

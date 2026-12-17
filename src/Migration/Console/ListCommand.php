@@ -9,6 +9,9 @@ use Oak\Contracts\Console\OutputInterface;
 use Oak\Contracts\Container\ContainerInterface;
 use Oak\Migration\MigrationManager;
 
+/**
+ * @deprecated Use dry's revision system (tallieutallieu/dry) instead; oak's Migration and Seeding modules will be removed.
+ */
 class ListCommand extends Command
 {
     /**

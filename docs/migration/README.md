@@ -1,5 +1,8 @@
 # Migration System
 
+> [!warning] Deprecated
+> Oak's Migration and Seeding modules are deprecated and will be removed. Use dry's revision system (`tallieutallieu/dry`) instead.
+
 ## Table of Contents
 
 1. [Overview](#overview)

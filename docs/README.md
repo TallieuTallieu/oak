@@ -9,7 +9,7 @@ Documentation for Oak, a simple PHP building block framework.
 
 ### 1. [Migration System](migration/README.md)
 
-Versioned revisions per package or project, console commands, and cross-migrator ordering with `MigratorRevision`. Includes the [file-based revisions pattern](migration/file-based-revisions.md) used by dry projects.
+Versioned revisions per package or project, console commands, and cross-migrator ordering with `MigratorRevision`. Includes the [file-based revisions pattern](migration/file-based-revisions.md) used by dry projects. Deprecated: use dry's revision system (`tallieutallieu/dry`) instead.
 
 ### 2. Container
 
@@ -49,7 +49,7 @@ Session and cookie handling.
 
 ### 11. [Seeding](seeding/README.md)
 
-Explicitly registered project seeders, manual execution, and integration with migration revisions. Projects control data handling and rollback.
+Explicitly registered project seeders, manual execution, and integration with migration revisions. Projects control data handling and rollback. Deprecated: use dry's revision system (`tallieutallieu/dry`) instead.
 
 ## Using with Obsidian
 

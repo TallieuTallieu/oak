@@ -7,6 +7,9 @@ use Oak\Contracts\Migration\MigrationLoggerInterface;
 use Oak\Contracts\Migration\RevisionInterface;
 use Oak\Contracts\Migration\VersionStorageInterface;
 
+/**
+ * @deprecated Use dry's revision system (tallieutallieu/dry) instead; oak's Migration and Seeding modules will be removed.
+ */
 class Migrator
 {
     /**
@@ -94,6 +97,16 @@ class Migrator
     {
         $this->revisions = $revisions;
         $this->maxVersion = count($this->revisions);
+    }
+
+    /**
+     * Gets the revisions in order, as registered (instances or class names)
+     *
+     * @return array<int, RevisionInterface|class-string<RevisionInterface>>
+     */
+    public function getRevisions(): array
+    {
+        return $this->revisions;
     }
 
     /**

@@ -5,6 +5,9 @@ namespace Oak\Migration\Console;
 use Oak\Console\Command\Command;
 use Oak\Console\Command\Signature;
 
+/**
+ * @deprecated Use dry's revision system (tallieutallieu/dry) instead; oak's Migration and Seeding modules will be removed.
+ */
 class MigrationCommand extends Command
 {
     protected function createSignature(Signature $signature): Signature

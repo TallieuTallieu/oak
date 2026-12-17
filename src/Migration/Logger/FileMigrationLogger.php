@@ -6,6 +6,9 @@ use Oak\Contracts\Filesystem\FilesystemInterface;
 use Oak\Contracts\Migration\MigrationLoggerInterface;
 use Oak\Contracts\Migration\RevisionInterface;
 
+/**
+ * @deprecated Use dry's revision system (tallieutallieu/dry) instead; oak's Migration and Seeding modules will be removed.
+ */
 class FileMigrationLogger implements MigrationLoggerInterface
 {
     /**

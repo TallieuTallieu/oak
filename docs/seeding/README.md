@@ -1,5 +1,8 @@
 # Seeding
 
+> [!warning] Deprecated
+> Oak's Migration and Seeding modules are deprecated and will be removed. Use dry's revision system (`tallieutallieu/dry`) instead.
+
 Define reusable project seeders and run each explicitly, either from the console or at a chosen point in a migration sequence. Oak does not depend on a database library or dry.
 
 ## Define a seeder

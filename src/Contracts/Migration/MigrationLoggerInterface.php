@@ -2,6 +2,9 @@
 
 namespace Oak\Contracts\Migration;
 
+/**
+ * @deprecated Use dry's revision system (tallieutallieu/dry) instead; oak's Migration and Seeding modules will be removed.
+ */
 interface MigrationLoggerInterface
 {
     /**

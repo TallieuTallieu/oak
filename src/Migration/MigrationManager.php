@@ -4,6 +4,9 @@ namespace Oak\Migration;
 
 use Oak\Contracts\Container\ContainerInterface;
 
+/**
+ * @deprecated Use dry's revision system (tallieutallieu/dry) instead; oak's Migration and Seeding modules will be removed.
+ */
 class MigrationManager
 {
     /**

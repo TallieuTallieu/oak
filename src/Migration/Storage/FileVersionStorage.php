@@ -6,6 +6,9 @@ use Oak\Contracts\Filesystem\FilesystemInterface;
 use Oak\Contracts\Migration\VersionStorageInterface;
 use Oak\Migration\Migrator;
 
+/**
+ * @deprecated Use dry's revision system (tallieutallieu/dry) instead; oak's Migration and Seeding modules will be removed.
+ */
 class FileVersionStorage implements VersionStorageInterface
 {
     /**

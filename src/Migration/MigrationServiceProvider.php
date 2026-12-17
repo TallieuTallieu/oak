@@ -13,6 +13,9 @@ use Oak\ServiceProvider;
 use Oak\Contracts\Migration\MigrationLoggerInterface;
 use Oak\Contracts\Migration\VersionStorageInterface;
 
+/**
+ * @deprecated Use dry's revision system (tallieutallieu/dry) instead; oak's Migration and Seeding modules will be removed.
+ */
 class MigrationServiceProvider extends ServiceProvider
 {
     public function register(ContainerInterface $app)

@@ -1,5 +1,8 @@
 # File-Based Revisions in Projects
 
+> [!warning] Deprecated
+> Oak's Migration and Seeding modules are deprecated and will be removed. Use dry's revision system (`tallieutallieu/dry`) instead.
+
 How dry projects organize their revisions on top of Oak's migration system, and how to interleave package migrations with `MigratorRevision`. This pattern is used across multiple projects (delhaize-nederename and others).
 
 ## Table of Contents
